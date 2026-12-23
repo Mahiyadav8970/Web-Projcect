@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <title>Shirsti Yadav · Creative portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="mark" href="#home" aria-label="Shirsti Yadav home"
+          ><svg
+            width="67"
+            viewBox="0 0 72 36"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M9 3H39L34 10H14L12 14H32L34 17L26 33H0L4 26H21L23 22H3L1 18Z"
+            />
+            <path
+              d="M38 3H48L51 14 62 3H72L54 22 48 33H37L44 20Z"
+              fill="var(--pink)"
+            /></svg
+        ></a>
+        <nav id="nav">
+          <a class="active" href="#home">Home</a><a href="#about">About</a
+          ><a href="#education">Education</a><a href="#skills">Skills</a
+          ><a href="#projects">Projects</a>
+        </nav>
+        <a class="contact-link" href="#contact"
+          >Let's talk
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-up-right"
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg
+        ></a>
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-controls="nav"
+          aria-expanded="false"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-menu"
+            xmlns="http://www.w3.org/2000/svg"
+            width="27"
+            height="27"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="home">
+        <div class="wrap split">
+          <div class="intro">
+            <div class="kicker"><i></i>Student &amp; painter</div>
+            <h1>Shirsti<br /><em>Yadav</em></h1>
+            <p>
+              I study Computer Science and paint in my free time. Here’s where
+              my favourite colours meet my first lines of code.
+            </p>
+            <div class="actions">
+              <a class="cta" href="#projects"
+                >View projects
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-down-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="21"
+                  height="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m7 7 10 10" />
+                  <path d="M17 7v10H7" /></svg></a
+              ><button class="paint" data-studio>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-paintbrush"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="19"
+                  height="19"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m14.622 17.897-10.68-2.913" />
+                  <path
+                    d="M18.376 2.622a1 1 0 1 1 3.002 3.002L17.36 9.643a.5.5 0 0 0 0 .707l.944.944a2.41 2.41 0 0 1 0 3.408l-.944.944a.5.5 0 0 1-.707 0L8.354 7.348a.5.5 0 0 1 0-.707l.944-.944a2.41 2.41 0 0 1 3.408 0l.944.944a.5.5 0 0 0 .707 0z"
+                  />
+                  <path
+                    d="M9 8c-1.804 2.71-3.97 3.46-6.583 3.948a.507.507 0 0 0-.302.819l7.32 8.883a1 1 0 0 0 1.185.204C12.735 20.405 16 16.792 16 15"
+                  />
+                </svg>
+                Paint with me
+              </button>
+            </div>
+          </div>
+          <div class="cover">
+            <img
+              src="assets/painter.png"
+              alt="Cyberpunk illustration of Shirsti holding a paintbrush in front of a neon city"
+            /><i></i><i></i><i></i>
+          </div>
+        </div>
+      </section>
+      <div class="tape" aria-hidden="true">
+        <div>
+          Web development <b>✦</b> Painting <b>✦</b> Computer science
+          <b>✦</b> Digital art <b>✦</b> Web development <b>✦</b> Painting
+          <b>✦</b> Computer science <b>✦</b> Digital art <b>✦</b>
+        </div>
+      </div>
+      <div class="wrap profile">
+        <section id="about">
+          <div class="portraits">
+            <div class="photo">
+              <img src="assets/portrait.jpg" alt="Shirsti in a floral kurta" />
+            </div>
+            <div class="gallery">
+              <span aria-live="polite">01 / 03</span
+              ><button aria-label="Previous portrait">
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-left"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m12 19-7-7 7-7" />
+                  <path d="M19 12H5" />
+                </svg></button
+              ><button aria-label="Next portrait">
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="text">
+            <div class="kicker"><i></i>01 / Profile</div>
+            <h2>About <em>me</em></h2>
+            <p>
+              Hi, I’m Shirsti. I’m a first-year B.Tech student at Rungta
+              International Skill University in Bhilai.
+            </p>
+            <p>
+              I love painting, especially in pink and blue. On paper, I mix the
+              colours with a brush. On screen, I get to play with light, motion
+              and a few lines of CSS.
+            </p>
+            <a href="../01-Introduction/index.html" class="inline"
+              >Visit my introduction
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-arrow-up-right"
+                xmlns="http://www.w3.org/2000/svg"
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" /></svg
+            ></a>
+          </div>
+        </section>
+        <div class="facts">
+          <section id="education">
+            <div class="kicker"><i></i>02 / Education</div>
+            <h2>Education</h2>
+            <h3>Rungta International Skill University</h3>
+            <p>
+              B.Tech in Computer Science &amp; Engineering<br />CSE Core ·
+              Bhilai, Chhattisgarh
+            </p>
+            <div class="year">Year 01 <span>/</span> Semester 01</div>
+          </section>
+          <section id="skills">
+            <div class="kicker"><i></i>03 / Toolkit</div>
+            <h2>Skills</h2>
+            <ul>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-code-xml"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m18 16 4-4-4-4" />
+                  <path d="m6 8-4 4 4 4" />
+                  <path d="m14.5 4-5 16" /></svg
+                ><strong>HTML</strong><span>Structure &amp; forms</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-layers"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+                  />
+                  <path
+                    d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+                  />
+                  <path
+                    d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+                  /></svg
+                ><strong>CSS</strong><span>Layouts &amp; animation</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-braces"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"
+                  />
+                  <path
+                    d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"
+                  /></svg
+                ><strong>JavaScript</strong
+                ><span>Interactions &amp; logic</span>
+              </li>
+              <li>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-palette"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"
+                  />
+                  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg
+                ><strong>Painting</strong><span>Colour &amp; composition</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+      <section id="projects">
+        <div class="wrap">
+          <div class="kicker"><i></i>04 / Web development</div>
+          <div class="head">
+            <h2>My <em>projects</em></h2>
+            <div class="filters" aria-label="Filter projects">
+              <button aria-pressed="true" data-filter="all">All</button
+              ><button aria-pressed="false" data-filter="site">Websites</button
+              ><button aria-pressed="false" data-filter="tool">Tools</button>
+            </div>
+          </div>
+          <div class="work">
+            <a
+              href="../01-Introduction/index.html"
+              target="_blank"
+              rel="noopener"
+              data-type="site"
+            >
+              <figure>
+                <img
+                  src="assets/project-1.jpg"
+                  alt="Floral personal introduction page"
+                />
+              </figure>
+              <div class="row">
+                <div>
+                  <small>01 / Website</small>
+                  <h3>My introduction</h3>
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-up-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+              <p>Browse three portraits and mix a custom colour.</p></a
+            >
+            <a
+              href="../02-Registration/registration.html"
+              target="_blank"
+              rel="noopener"
+              data-type="tool"
+            >
+              <figure>
+                <img src="assets/project-2.jpg" alt="Classbook form" />
+              </figure>
+              <div class="row">
+                <div>
+                  <small>02 / Tool</small>
+                  <h3>Classbook</h3>
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-up-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+              <p>Register a student and search the class list.</p></a
+            >
+            <a
+              href="../03-College/index.html"
+              target="_blank"
+              rel="noopener"
+              data-type="site"
+            >
+              <figure>
+                <img src="assets/project-3.jpg" alt="University homepage" />
+              </figure>
+              <div class="row">
+                <div>
+                  <small>03 / Website</small>
+                  <h3>Rungta campus</h3>
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-up-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+              <p>Compare courses and take a photo tour of my university.</p></a
+            >
+            <a
+              href="../04-Calculator/index.html"
+              target="_blank"
+              rel="noopener"
+              data-type="tool"
+            >
+              <figure>
+                <img src="assets/project-4.jpg" alt="Orbit calculator" />
+              </figure>
+              <div class="row">
+                <div>
+                  <small>04 / Tool</small>
+                  <h3>Orbit calculator</h3>
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-arrow-up-right"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="34"
+                  height="34"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </div>
+              <p>Calculate with the keypad and recall previous results.</p></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="studio wrap">
+        <div>
+          <div class="kicker"><i></i>Interactive canvas</div>
+          <h2>Neon <em>paint</em></h2>
+          <p>Turn a single brushstroke into a glowing pattern.</p>
+          <button class="cta" data-studio>
+            Open canvas
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-paintbrush"
+              xmlns="http://www.w3.org/2000/svg"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m14.622 17.897-10.68-2.913" />
+              <path
+                d="M18.376 2.622a1 1 0 1 1 3.002 3.002L17.36 9.643a.5.5 0 0 0 0 .707l.944.944a2.41 2.41 0 0 1 0 3.408l-.944.944a.5.5 0 0 1-.707 0L8.354 7.348a.5.5 0 0 1 0-.707l.944-.944a2.41 2.41 0 0 1 3.408 0l.944.944a.5.5 0 0 0 .707 0z"
+              />
+              <path
+                d="M9 8c-1.804 2.71-3.97 3.46-6.583 3.948a.507.507 0 0 0-.302.819l7.32 8.883a1 1 0 0 0 1.185.204C12.735 20.405 16 16.792 16 15"
+              />
+            </svg>
+          </button>
+        </div>
+        <canvas
+          width="680"
+          height="490"
+          id="sample"
+          aria-label="Glowing pink and blue geometric flower"
+        ></canvas>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <div class="kicker"><i></i>05 / Contact</div>
+          <h2>Let's <em>talk.</em></h2>
+          <div class="email">
+            <a href="mailto:shirstiyadav21@gmail.com"
+              >shirstiyadav21@gmail.com</a
+            ><button aria-label="Copy email" id="copy">
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-copy"
+                xmlns="http://www.w3.org/2000/svg"
+                width="21"
+                height="21"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path
+                  d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                />
+              </svg>
+            </button>
+          </div>
+          <span id="notice" role="status"></span>
+          <a
+            class="inline"
+            href="https://github.com/shirstiyadav-glitch"
+            target="_blank"
+            rel="noopener"
+            >GitHub profile
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-arrow-up-right"
+              xmlns="http://www.w3.org/2000/svg"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Shirsti Yadav</span><a href="#home">Back to top ↑</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <div class="row">
+        <h3 id="title">Neon paint</h3>
+        <button id="close" aria-label="Close canvas">
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-x"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="tools">
+        <div id="palette"></div>
+        <label
+          >Brush
+          <input
+            type="range"
+            min="1"
+            max="20"
+            value="5"
+            aria-label="Brush size"
+        /></label>
+        <select aria-label="Brush symmetry">
+          <option value="1">Freehand</option>
+          <option value="2">Mirror</option>
+          <option value="6">Kaleidoscope</option>
+        </select>
+      </div>
+      <canvas
+        id="canvas"
+        width="1200"
+        height="800"
+        aria-label="Draw on this canvas using your mouse or finger"
+      ></canvas>
+      <div class="tools">
+        <button id="undo" disabled>
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-undo-2"
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M9 14 4 9l5-5" />
+            <path
+              d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11"
+            />
+          </svg>
+          Undo</button
+        ><button id="clear">Clear</button
+        ><a id="save" class="cta" href="#" download="neon-paint.png"
+          >Save PNG
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-download"
+            xmlns="http://www.w3.org/2000/svg"
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 15V3" />
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <path d="m7 10 5 5 5-5" /></svg
+        ></a>
+      </div>
+    </dialog>
+  </body>
+</html>

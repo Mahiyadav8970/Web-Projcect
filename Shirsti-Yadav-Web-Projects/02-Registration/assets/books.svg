@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="242" viewBox="0 0 380 242">
+<defs><linearGradient id="navy" x2=".7" y2="1"><stop stop-color="#1e286a"/><stop offset="1" stop-color="#080d43"/></linearGradient>
+<g id="book"><path d="m4 7 106-7 140 31v29L144 81 5 47Q-6 39 4 7" fill="currentColor"/><path d="m142 46 110-16v25L142 75q-10-13 0-29" fill="#fff9fc"/><path d="m142 54 106-17m-106 23 106-17m-106 23 106-17" stroke="#d3cfee" stroke-width="2"/><path d="M6 10 141 42M19 17v24M26 19v24M117 39v24" stroke="#fff" stroke-opacity=".6" stroke-width="3"/></g></defs>
+<path d="M355 182Q373 75 240 18T39 181" fill="#578aff"/>
+<path d="M16 126Q-15 197 180 115T340 39" stroke="#ffc1dc" stroke-dasharray="7 5" fill="none" stroke-width="2"/>
+<g fill="#ffde76"><path d="M50 26Q50 52 74 53 50 55 50 81 48 56 26 53 48 50 50 26M334 82Q334 110 358 111 335 114 334 141 333 114 310 111 333 108 334 82"/></g>
+<g transform="translate(68 155)" color="#ffa7cd"><use href="#book"/></g>
+<g transform="translate(44 118)" color="#95cdff"><use href="#book"/></g>
+<g transform="rotate(-8 170 80)"><path d="M95 61v54q80-21 158 1V60" fill="url(#navy)"/><path d="m39 57 141-45 139 51-143 46Z" fill="#273071" stroke="#111951" stroke-width="4"/>
+<path d="m180 58-101 8v57" fill="none" stroke="#ffca52" stroke-width="5"/><ellipse cx="178" cy="58" rx="10" ry="6" fill="#ffce4a"/><path d="M76 120h7l8 38H67z" fill="#ffc045"/><circle cx="79" cy="119" r="7" fill="#ffdd70"/></g></svg>
